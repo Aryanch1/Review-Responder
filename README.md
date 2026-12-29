@@ -7,3 +7,5 @@ Writes calm, professional responses to customer reviews for a small business: gr
 Run `/review-responder` followed by the review text and what the shop offers — or just say "Reply to this review".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
